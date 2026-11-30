@@ -50,8 +50,7 @@ Therefore, its value should not be modified becouse must ```match``` the corresp
 ```xml
 <masters> <!-- Main configuration element for the EtherCAT bus -->
  <master idx="0" appTimePeriod="1000000" refClockSyncCycles="1"> <!-- EtherCAT master definition: idx – master index, appTimePeriod – application cycle time in ns (1 ms), refClockSyncCycles – number of reference clock synchronization cycles -->
-  <slave idx="0" type="EK1100"/> <!-- First slave device: Beckhoff EK1100 EtherCAT coupler -->
-  <slave idx="1" type="generic" vid="00000766" pid="00000402" configPdos="true"> <!-- Second slave device: generic EtherCAT device, vid – vendor ID, pid – product ID, configPdos – enables manual PDO configuration -->
+  <slave idx="1" type="generic" vid="00000766" pid="00000402" configPdos="true"> <!-- First slave device: generic EtherCAT device, vid – vendor ID, pid – product ID, configPdos – enables manual PDO configuration -->
    <dcConf assignActivate="300" sync0Cycle="*1" sync0Shift="0"/> <!-- Distributed Clocks configuration: assignActivate – DC activation value, sync0Cycle – SYNC0 cycle equal to one application cycle, sync0Shift – SYNC0 time shift set to 0 -->
     <syncManager idx="0" dir="out"/> <!-- Sync Manager 0: Empty output channel – no process data is transmitted; used to clear/reset the channel -->
     <syncManager idx="1" dir="in"/> <!-- Sync Manager 1: Empty input channel – no process data is received; used to clear/reset the channel -->
