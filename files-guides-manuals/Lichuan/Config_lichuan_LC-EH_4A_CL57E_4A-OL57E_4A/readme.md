@@ -1,2 +1,2 @@
 For ethercat stepper only.     
-not checked.     
+Not checked.     
