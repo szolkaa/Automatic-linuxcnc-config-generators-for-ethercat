@@ -7,7 +7,7 @@
 
  
   Slave 0: 3 motors. Axes: a0 = 0x6xxx, a1 = 0x68xx, a2 = 0x70xx, a3 = 0x78xx
-  4 motors in total. 
+  3 motors in total. 
 -->
 <masters>
   <master idx="0" appTimePeriod="1000000" refClockSyncCycles="1">
