@@ -17,7 +17,7 @@
       <!-- Distributed Clocks: Sync0 = servo thread period (1 ms) -->
       <dcConf assignActivate="300" sync0Cycle="*1" sync0Shift="0"/>
 
-      <!-- CSP (cyclic synchronous position) operating mode for 4 axes.
+      <!-- CSP (cyclic synchronous position) operating mode for 3 axes.
            6060 is not in the PDO, so we set it via SDO at startup. -->
       <sdoConfig idx="6060" subIdx="00"><sdoDataRaw data="08"/></sdoConfig>
       <sdoConfig idx="6860" subIdx="00"><sdoDataRaw data="08"/></sdoConfig>
