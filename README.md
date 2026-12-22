@@ -2,6 +2,7 @@
 
      
 To use the following programs on Windows/Linux, Python 3.14 with tkinter is required. Then Open with …Phyton. 
+```sudo apt install python3-full python3-pip python3-dev```
 ***
 
 <details>
