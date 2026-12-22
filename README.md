@@ -872,8 +872,7 @@ Recommended range for ball-screw-driven systems: 15–20
 
 
 
-* note that the parser in the XML generator has been adjusted only for Lichuan ESI.xml.
-The HAL and INI generators can still be used with a fixed version of ethercat-conf.xml that has been manually adjusted beforehand.
+* The XML generator's parser complies with the ETG.2000 schema standard.
          
 **To the XML generator and the ethercat-conf.xml file, two additional lines have been added for each slave to clear the SM0/SM1 mailboxes that caused Lichuan to enter the PRE-OP error state. For different drives, these lines are probably not necessary.
 ```
