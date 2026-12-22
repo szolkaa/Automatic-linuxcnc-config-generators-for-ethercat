@@ -872,7 +872,7 @@ Recommended range for ball-screw-driven systems: 15–20
 
 
 
-* The XML generator's parser complies with the ETG.2000 schema standard.
+* The XML generator's parser complies with the ETG.2000 schema.
          
 **To the XML generator and the ethercat-conf.xml file, two additional lines have been added for each slave to clear the SM0/SM1 mailboxes that caused Lichuan to enter the PRE-OP error state. For different drives, these lines are probably not necessary.
 ```
