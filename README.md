@@ -888,6 +888,5 @@ It is also possible to operate motors equipped with incremental encoders using t
 Incremental encoders are optionally used in spindles or rotary axes.
 
 https://www.youtube.com/@gitszolkaa     
-                     
-<a href='https://ko-fi.com/U4N62D1S8F' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
 
