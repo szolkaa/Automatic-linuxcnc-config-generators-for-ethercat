@@ -832,7 +832,10 @@ After that, you can adjust parameter P09.01 (Group 1 Rigidity Level Selection). 
 - ```P08.01``` – Speed Loop Integration       
 - ```P08.02``` – Position Loop Gain        
         
-For reasons that are still unclear, in CSP mode, the following error increases proportionally with velocity, indicating a dynamic lag in the control system.          
+For reasons that are still unclear, the following error in CSP (Cyclic Synchronous Position) mode increases proportionally with feed velocity, indicating a dynamic lag in the control system.      
+The relationship between the following error and feed velocity corresponds to an equivalent time delay of approximately 25 ms.                  
+Following Error = Feed Velocity × Equivalent Time Delay     50 mm/s × 0.025 s = 1.25 mm  
+         
 This suggests that there may be another factor in the control system overriding or limiting the effect of the target position and speed feedforward, preventing them from functioning as expected.       
 ```Until this issue is resolved, CSV mode is recommended.```    
           
